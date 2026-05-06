@@ -1,0 +1,5 @@
+/* Disable initial "shrink → full" transition */
+.react-viewer-transition {
+  transform: none !important;
+  transition: none !important;
+}

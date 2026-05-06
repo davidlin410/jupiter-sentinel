@@ -1,0 +1,13 @@
+{
+  "nav": {
+    "dashboards": {
+      "dashboards": "仪表板",
+      "home": "首页"
+    },
+    "settings": {
+      "settings": "设置",
+      "general": "常规",
+      "appearance": "外观"
+    }
+  }
+}
